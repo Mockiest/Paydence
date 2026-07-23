@@ -1,0 +1,17 @@
+[
+  {
+    "category": "electricity",
+    "state": null,
+    "geography_type": "national",
+    "year": 2024,
+    "monthly_value": 144.0,
+    "unit": "household",
+    "source": "U.S. Energy Information Administration",
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=65244",
+    "date_accessed": "2026-07-23",
+    "notes": "Average monthly residential electric bill for U.S. customers in 2024.",
+    "methodology_note": "Bills vary materially by home size, climate, heating source, household size, season, and energy efficiency.",
+    "confidence": "moderate",
+    "includes_utilities": false
+  }
+]

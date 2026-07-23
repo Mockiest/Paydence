@@ -1,0 +1,68 @@
+[
+  {
+    "category": "housing",
+    "geography": "United States",
+    "geography_type": "national",
+    "year": 2024,
+    "monthly_value": 1800.0,
+    "unit": "household",
+    "source": "U.S. Census Bureau / housing cost data",
+    "source_url": "https://www.census.gov/",
+    "notes": "A broad national housing-cost reference for a typical household."
+  },
+  {
+    "category": "utilities",
+    "geography": "United States",
+    "geography_type": "national",
+    "year": 2024,
+    "monthly_value": 250.0,
+    "unit": "household",
+    "source": "U.S. Energy Information Administration",
+    "source_url": "https://www.eia.gov/",
+    "notes": "Approximate residential utility spending reference."
+  },
+  {
+    "category": "groceries",
+    "geography": "United States",
+    "geography_type": "national",
+    "year": 2024,
+    "monthly_value": 550.0,
+    "unit": "per_person",
+    "source": "USDA food-at-home estimates",
+    "source_url": "https://www.ers.usda.gov/",
+    "notes": "A national food-at-home reference that should be scaled by household size."
+  },
+  {
+    "category": "phone",
+    "geography": "United States",
+    "geography_type": "national",
+    "year": 2024,
+    "monthly_value": 80.0,
+    "unit": "per_line",
+    "source": "Federal Communications Commission",
+    "source_url": "https://www.fcc.gov/",
+    "notes": "A broad service-only reference for a single phone line."
+  },
+  {
+    "category": "insurance",
+    "geography": "United States",
+    "geography_type": "national",
+    "year": 2024,
+    "monthly_value": 160.0,
+    "unit": "per_vehicle",
+    "source": "National Association of Insurance Commissioners",
+    "source_url": "https://content.naic.org/",
+    "notes": "A national reference for auto insurance cost per insured vehicle."
+  },
+  {
+    "category": "subscriptions",
+    "geography": "United States",
+    "geography_type": "national",
+    "year": 2024,
+    "monthly_value": 60.0,
+    "unit": "household",
+    "source": "Consumer Reports / market review",
+    "source_url": "https://www.consumerreports.org/",
+    "notes": "A rough reference for recurring digital subscription costs."
+  }
+]

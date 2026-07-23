@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "last_reviewed": "2026-07-23",
+  "policy": "The planner reads reviewed local files only. It never sends user financial inputs to benchmark sources.",
+  "priority": ["state", "regional", "national", "income burden only", "unable to compare reliably"],
+  "state_coverage": {
+    "rent": "National fallback is bundled. update_benchmarks.py can fetch all 50 states and DC from the Census ACS API when a Census API key is configured.",
+    "electricity": "National EIA fallback is bundled. State bill data requires a reviewed EIA import.",
+    "auto_insurance": "National NAIC fallback is bundled. State data is intentionally not inferred from premiums or third-party estimates."
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "category": "auto_insurance",
+    "state": null,
+    "geography_type": "national",
+    "year": 2022,
+    "monthly_value": 93.83,
+    "unit": "per_vehicle",
+    "source": "National Association of Insurance Commissioners, 2021–2022 Auto Insurance Database Report",
+    "source_url": "https://content.naic.org/article/naic-releases-2021-2022-auto-insurance-database-report",
+    "date_accessed": "2026-07-23",
+    "notes": "National 2022 average expenditure per insured vehicle ($1,126 annually) divided by 12.",
+    "methodology_note": "Coverage, age, driving history, ZIP code, vehicle, deductible, and lawful credit-based factors can materially change premiums.",
+    "confidence": "moderate",
+    "includes_utilities": false
+  }
+]

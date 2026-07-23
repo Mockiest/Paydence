@@ -1,0 +1,17 @@
+[
+  {
+    "category": "rent",
+    "state": null,
+    "geography_type": "national",
+    "year": 2024,
+    "monthly_value": 1487.0,
+    "unit": "renter_household",
+    "source": "U.S. Census Bureau American Community Survey, table B25064",
+    "source_url": "https://data.census.gov/table/ACSDT1Y2024.B25064",
+    "date_accessed": "2026-07-23",
+    "notes": "National median gross rent for renter-occupied units paying cash rent; gross rent includes rent plus estimated utilities and fuels.",
+    "methodology_note": "Use only when the entered amount is the full household amount and includes utilities.",
+    "confidence": "high",
+    "includes_utilities": true
+  }
+]

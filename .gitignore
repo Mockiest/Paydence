@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local diagnostics and generated validation output
+*.log
+streamlit-*.stdout.log
+streamlit-*.stderr.log
+verification_output.txt
+qa_failures.json
+field_audit.json
+.codex/
+data/backups/
+data/update_benchmarks.log
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.key
+*.pem
+*_token.txt
+*_apikey.txt
